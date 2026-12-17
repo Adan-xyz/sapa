@@ -1,0 +1,1 @@
+function sapa(n) { print(`Halo, ${n}!`); }
